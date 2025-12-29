@@ -19,7 +19,7 @@ export function GlowButton({ children, variant = "primary", onClick }: GlowButto
         relative px-8 py-4 rounded-xl font-medium overflow-hidden
         transition-all duration-300
         ${isPrimary 
-          ? 'text-gray-900' 
+          ? 'text-black' 
           : 'text-white'
         }
       `}
@@ -28,15 +28,15 @@ export function GlowButton({ children, variant = "primary", onClick }: GlowButto
       <div className={`
         absolute inset-0 backdrop-blur-sm
         ${isPrimary 
-          ? 'bg-gradient-to-r from-cyan-400 to-blue-500' 
-          : 'bg-white/5 border border-cyan-500/30'
+          ? 'bg-gradient-to-r from-orange-400 to-orange-500' 
+          : 'bg-white/5 border border-orange-500/30'
         }
       `} />
 
       {/* Animated Glow Effect */}
       {isPrimary && (
         <motion.div
-          className="absolute inset-0 bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 opacity-0"
+          className="absolute inset-0 bg-gradient-to-r from-orange-300 via-orange-400 to-orange-500 opacity-0"
           whileHover={{ opacity: 1 }}
           transition={{ duration: 0.3 }}
         />
@@ -60,8 +60,8 @@ export function GlowButton({ children, variant = "primary", onClick }: GlowButto
       <div className={`
         absolute inset-0 blur-xl opacity-50
         ${isPrimary 
-          ? 'bg-gradient-to-r from-cyan-400 to-blue-500' 
-          : 'bg-cyan-500/20'
+          ? 'bg-gradient-to-r from-orange-400 to-orange-500' 
+          : 'bg-orange-500/20'
         }
         -z-10
       `} />
